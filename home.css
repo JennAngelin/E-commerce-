@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(90deg, #1b1b1b, #343a40);
+  color: #fff;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  font-size: 1rem;
+  font-weight: 300;
+  color: #dcdcdc;
+  font-style: italic;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+nav a:hover,
+nav a.active {
+  background: #ffffff;
+  color: #343a40;
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.2);
+}
+
+header img{
+    width: 100px;
+    height: 100px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100vh;
+}
+
+
+
+
+
+.products{
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.product-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+
+.product-card{
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 1) ;
+    transition: transform 0.2s;
+}
+
+
+.product-card:hover{
+    transform: translateY(-5px);
+
+
+}
+
+
+.product-card img{
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+
+.product-card h3{
+    margin: 10px 0;
+}
+
+
+.product-card button{
+    background: #0056b3;
+    color: #ffffff;
+    border: none;
+    padding: 8px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+
+.product-card button:hover{
+    background: #007bff;
+}
+
+
+footer{
+    background: #343a40;
+    color: #ffffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
